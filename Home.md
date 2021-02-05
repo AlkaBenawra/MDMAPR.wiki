@@ -2,5 +2,6 @@ Welcome to the MDMAPR wiki!
 
 This wiki serves as a user guide that gives assistance to researchers learning to use MDMAPR 2.0. In this document, users will see instructions on installing and using MDMAPR 2.0 MySQL database.
 
-The Molecular Detection Mapping and Analysis Platform for R 2.0 (MDMAPR 2.0), application allows for the spatial visualization of run qPCR
-sample collection locations to reveal species presence/absence patterns. The application has the ability to connect to a custom developed MySQL database in order to populate the applications interface with data. The user interface of the MDMAPR 2.0 is built using R shinydashboard whichmis an open-source R package for web application development.
+The MDMAPR is a Shiny web application that is able to merge raw qPCR fluorescence data and metadata together to facilitate the spatial visualization of species presence/absence detections. The application also has the ability to visualize qPCR fluorescence curves and standard curves to evaluate data quality. 
+
+The MDMAPR shiny application has the option to be connected to a custom developed MySQL database in order to populate the applications interface with data. Data can also be uploaded directly on the application for analysis. The MDMAPR 2.0 is built using R shinydashboard which is an open-source R package for web application development.
